@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootcamp 2 - Expert IA Finance Quantitative, Comptabilité & Audit</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        h1 {
+            color: #1a365d;
+            text-align: center;
+            border-bottom: 4px solid #2a5298;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        h2 {
+            color: #2d3748;
+            background: linear-gradient(135deg, #e6fffa 0%, #b2f5ea 100%);
+            padding: 18px;
+            border-left: 6px solid #2a5298;
+            margin: 30px 0 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        h3 {
+            color: #2a5298;
+            border-bottom: 2px solid #bee3f8;
+            padding-bottom: 8px;
+            font-size: 1.3em;
+        }
+        .week-block {
+            background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+            border: 2px solid #cbd5e0;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .time-slot {
+            background: white;
+            border-left: 5px solid #48bb78;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .morning { 
+            border-left-color: #ed8936; 
+            background: linear-gradient(135deg, #fff5f0 0%, #fed7cc 100%);
+        }
+        .afternoon { 
+            border-left-color: #3182ce; 
+            background: linear-gradient(135deg, #ebf8ff 0%, #bee3f8 100%);
+        }
+        .evening { 
+            border-left-color: #805ad5; 
+            background: linear-gradient(135deg, #faf5ff 0%, #e9d8fd 100%);
+        }
+        
+        .course-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+            color: white;
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 8px 8px 8px 0;
+            transition: all 0.3s;
+            font-weight: 500;
+            box-shadow: 0 3px 10px rgba(42, 82, 152, 0.3);
+        }
+        .course-link:hover {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            text-decoration: none;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(42, 82, 152, 0.4);
+        }
+        .ai-focus {
+            background: linear-gradient(135deg, #f0fff4 0%, #c6f6d5 100%);
+            border: 2px solid #48bb78;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .expert-level {
+            background: linear-gradient(135deg, #fffaf0 0%, #fbd38d 100%);
+            border: 2px solid #ed8936;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .warning {
+            background: linear-gradient(135deg, #fed7d7 0%, #fc8181 100%);
+            border: 2px solid #e53e3e;
+            border-radius: 10px;
+            padding: 18px;
+            margin: 20px 0;
+            color: #742a2a;
+        }
+        .tip {
+            background: linear-gradient(135deg, #e6fffa 0%, #81e6d9 100%);
+            border: 2px solid #38b2ac;
+            border-radius: 10px;
+            padding: 18px;
+            margin: 20px 0;
+            color: #234e52;
+        }
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 30px;
+        }
+        li {
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+        .daily-schedule {
+            background: linear-gradient(135deg, #fff5f5 0%, #fed7d7 100%);
+            border: 3px solid #fc8181;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+        .prerequisites {
+            background: linear-gradient(135deg, #f7fafc 0%, #e2e8f0 100%);
+            border: 2px solid #a0aec0;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .project-highlight {
+            background: linear-gradient(135deg, #faf5ff 0%, #d6bcfa 100%);
+            border: 2px solid #9f7aea;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Bootcamp 2 - Expert IA Finance Quantitative, Comptabilité & Audit</h1>
+        <p style="text-align: center; font-size: 1.3em; color: #2a5298; font-weight: bold;">
+            <strong>Niveau Expert</strong> | 2 mois intensifs | 8h/jour | 5j/semaine | 320h total
+        </p>
+        
+        <div class="prerequisites">
+            <h2>📋 Prérequis (Bootcamp 1 Complété)</h2>
+            <ul>
+                <li>✅ <strong>Mathématiques :</strong> Algèbre linéaire, calcul, statistiques/probabilités</li>
+                <li>✅ <strong>Finance :</strong> Modèles quantitatifs de base, Black-Scholes, Monte Carlo</li>
+                <li>✅ <strong>Comptabilité & Audit :</strong> États financiers, contrôles internes</li>
+                <li>✅ <strong>Python :</strong> NumPy, Pandas, Matplotlib, APIs financières</li>
+            </ul>
+        </div>
+
+        <div class="ai-focus">
+            <h2>🎯 Transformation en Expert IA</h2>
+            <p><strong>Mission :</strong> Devenir un expert IA capable de révolutionner la finance quantitative, automatiser la comptabilité et intelligentiser l'audit</p>
+            <ul>
+                <li><strong>Machine Learning Avancé :</strong> Algorithmes prédictifs pour les marchés financiers</li>
+                <li><strong>Deep Learning :</strong> Réseaux de neurones pour pricing complexe et détection de fraudes</li>
+                <li><strong>NLP Financier :</strong> Analyse de documents, rapports automatisés, sentiment analysis</li>
+                <li><strong>Computer Vision :</strong> OCR documents comptables, détection d'anomalies visuelles</li>
+                <li><strong>Reinforcement Learning :</strong> Stratégies de trading automatisées</li>
+                <li><strong>MLOps Finance :</strong> Déploiement et monitoring de modèles en production</li>
+            </ul>
+        </div>
+
+        <div class="daily-schedule">
+            <h2>📅 Structure Journalière Intensive</h2>
+            <div class="time-slot morning">
+                <strong>08h30 - 11h30 (3h) - MATIN</strong><br>
+                IA Théorique Avancée + Algorithmes Spécialisés Finance
+            </div>
+            <div class="time-slot afternoon">
+                <strong>14h00 - 17h00 (3h) - APRÈS-MIDI</strong><br>
+                Applications Sectorielles : Finance Quantitative OU Comptabilité OU Audit
+            </div>
+            <div class="time-slot evening">
+                <strong>19h00 - 21h00 (2h) - SOIR</strong><br>
+                Programmation IA Avancée + Projets en Équipe
+            </div>
+        </div>
+
+        <div class="week-block">
+            <h2>🧠 SEMAINES 1-2 : Machine Learning Avancé + Finance Quantitative IA</h2>
+            
+            <div class="time-slot morning">
+                <h3>🌅 MATIN (3h) : Machine Learning pour Finance</h3>
+                <p><strong>Objectif :</strong> Maîtriser les algorithmes ML appliqués aux marchés financiers</p>
+                <a href="https://www.coursera.org/specializations/machine-learning-introduction" class="course-link" target="_blank">Machine Learning Specialization (Stanford/DeepLearning.AI)</a>
+                <a href="https://www.coursera.org/learn/machine-learning-finance" class="course-link" target="_blank">Introduction to Machine Learning in Production (DeepLearning.AI)</a>
+                <a href="https://www.coursera.org/learn/financial-machine-learning" class="course-link" target="_blank">Machine Learning for Trading (Google Cloud)</a>
+                <ul>
+                    <li>Régression/Classification pour prédiction de prix</li>
+                    <li>Clustering pour segmentation de portefeuilles</li>
+                    <li>Arbres de décision pour stratégies de trading</li>
+                    <li>SVM et Random Forest pour détection de signaux</li>
+                    <li>Cross-validation temporelle (time series split)</li>
+                </ul>
+            </div>
+
+            <div class="time-slot afternoon">
+                <h3>☀️ APRÈS-MIDI (3h) : Finance Quantitative + IA</h3>
+                <p><strong>Objectif :</strong> Révolutionner les modèles quantitatifs avec l'IA</p>
+                <a href="https://www.coursera.org/learn/financial-engineering-1" class="course-link" target="_blank">Financial Engineering and Risk Management Part I (Columbia University)</a>
+                <a href="https://www.coursera.org/learn/computational-finance" class="course-link" target="_blank">Computational Finance and Financial Econometrics (University of Washington)</a>
+                <ul>
+                    <li>Calibration de modèles Black-Scholes avec ML</li>
+                    <li>Pricing d'options exotiques avec réseaux de neurones</li>
+                    <li>Optimisation de portefeuille avec algorithmes génétiques</li>
+                    <li>Backtesting de stratégies avec validation croisée</li>
+                    <li>Gestion des risques basée sur l'IA</li>
+                </ul>
+            </div>
+
+            <div class="time-slot evening">
+                <h3>🌙 SOIR (2h) : Programmation ML Finance</h3>
+                <p><strong>Objectif :</strong> Implémenter des solutions IA en Python</p>
+                <a href="https://www.coursera.org/learn/applied-data-science-python" class="course-link" target="_blank">Applied Data Science with Python (University of Michigan)</a>
+                <ul>
+                    <li>Scikit-learn pour finance : preprocessing, pipelines</li>
+                    <li>Feature engineering pour données financières</li>
+                    <li>Hyperparameter tuning avec Optuna</li>
+                    <li>APIs ML (Alpha Vantage, Quandl) + stockage données</li>
+                    <li><strong>Projet :</strong> Prédicteur de volatilité S&P 500</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="week-block">
+            <h2>🔥 SEMAINES 3-4 : Deep Learning + Time Series + Trading Algorithmique</h2>
+            
+            <div class="time-slot morning">
+                <h3>🌅 MATIN (3h) : Deep Learning Spécialisé Finance</h3>
+                <p><strong>Objectif :</strong> Réseaux de neurones pour modèles financiers complexes</p>
+                <a href="https://www.coursera.org/specializations/deep-learning" class="course-link" target="_blank">Deep Learning Specialization (DeepLearning.AI)</a>
+                <a href="https://www.coursera.org/learn/neural-networks-deep-learning" class="course-link" target="_blank">Neural Networks and Deep Learning (DeepLearning.AI)</a>
+                <a href="https://www.coursera.org/learn/sequence-models" class="course-link" target="_blank">Sequence Models (DeepLearning.AI)</a>
+                <ul>
+                    <li>LSTM/GRU pour prédiction de séries temporelles financières</li>
+                    <li>Transformer models pour analyse de marchés</li>
+                    <li>Autoencoders pour détection d'anomalies trading</li>
+                    <li>GAN pour simulation de données de marché</li>
+                    <li>Attention mechanisms pour analyse multi-actifs</li>
+                </ul>
+            </div>
+
+            <div class="time-slot afternoon">
+                <h3>☀️ APRÈS-MIDI (3h) : Trading Algorithmique + Reinforcement Learning</h3>
+                <p><strong>Objectif :</strong> Stratégies de trading autonomes et adaptatifs</p>
+                <a href="https://www.coursera.org/learn/reinforcement-learning" class="course-link" target="_blank">Reinforcement Learning (University of Alberta)</a>
+                <a href="https://www.coursera.org/learn/algorithmic-trading" class="course-link" target="_blank">Algorithmic Trading and Finance Models with Python, R, and Stata Essential Training</a>
+                <ul>
+                    <li>Q-Learning pour stratégies de trading adaptatifs</li>
+                    <li>Actor-Critic methods pour gestion de portefeuille</li>
+                    <li>Multi-agent RL pour marchés compétitifs</li>
+                    <li>Backtesting avancé avec métriques de performance</li>
+                    <li>Risk-adjusted returns et Sharpe ratio dynamique</li>
+                </ul>
+            </div>
+
+            <div class="time-slot evening">
+                <h3>🌙 SOIR (2h) : TensorFlow/PyTorch Finance</h3>
+                <p><strong>Objectif :</strong> Frameworks deep learning pour applications financières</p>
+                <a href="https://www.coursera.org/learn/introduction-tensorflow" class="course-link" target="_blank">Introduction to TensorFlow for Artificial Intelligence (DeepLearning.AI)</a>
+                <ul>
+                    <li>TensorFlow/Keras pour modèles financiers</li>
+                    <li>PyTorch pour recherche en FinTech</li>
+                    <li>GPU acceleration pour calculs intensifs</li>
+                    <li>Model deployment avec TensorFlow Serving</li>
+                    <li><strong>Projet :</strong> LSTM pour prédiction crypto-monnaies</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="week-block">
+            <h2>📝 SEMAINES 5-6 : NLP Financier + Automatisation Comptable</h2>
+            
+            <div class="time-slot morning">
+                <h3>🌅 MATIN (3h) : NLP pour Documents Financiers</h3>
+                <p><strong>Objectif :</strong> Traitement automatique du langage appliqué à la finance</p>
+                <a href="https://www.coursera.org/specializations/natural-language-processing" class="course-link" target="_blank">Natural Language Processing Specialization (DeepLearning.AI)</a>
+                <a href="https://www.coursera.org/learn/language-processing" class="course-link" target="_blank">Natural Language Processing with Classification and Vector Spaces (DeepLearning.AI)</a>
+                <ul>
+                    <li>Sentiment analysis sur actualités financières/réseaux sociaux</li>
+                    <li>Named Entity Recognition (NER) pour entités financières</li>
+                    <li>Document classification (rapports annuels, communiqués)</li>
+                    <li>Text summarization pour rapports d'analyse</li>
+                    <li>Transformers (BERT, GPT) pour compréhension financière</li>
+                </ul>
+            </div>
+
+            <div class="time-slot afternoon">
+                <h3>☀️ APRÈS-MIDI (3h) : Automatisation Comptable IA</h3>
+                <p><strong>Objectif :</strong> Révolutionner les processus comptables avec l'IA</p>
+                <a href="https://www.coursera.org/learn/robotic-process-automation" class="course-link" target="_blank">Robotic Process Automation (RPA) (University of California, Irvine)</a>
+                <a href="https://www.coursera.org/learn/accounting-analytics" class="course-link" target="_blank">Accounting Analytics (University of Pennsylvania)</a>
+                <ul>
+                    <li>OCR intelligent pour factures/reçus (computer vision)</li>
+                    <li>Classification automatique des écritures comptables</li>
+                    <li>Détection d'erreurs et anomalies dans les comptes</li>
+                    <li>Rapprochements bancaires automatisés</li>
+                    <li>Génération automatique de rapports financiers</li>
+                </ul>
+            </div>
+
+            <div class="time-slot evening">
+                <h3>🌙 SOIR (2h) : Computer Vision + OCR Finance</h3>
+                <p><strong>Objectif :</strong> Analyse visuelle de documents financiers</p>
+                <a href="https://www.coursera.org/learn/convolutional-neural-networks" class="course-link" target="_blank">Convolutional Neural Networks (DeepLearning.AI)</a>
+                <ul>
+                    <li>OpenCV pour préprocessing de documents</li>
+                    <li>CNN pour classification de documents financiers</li>
+                    <li>Tesseract + ML pour OCR personnalisé</li>
+                    <li>Object detection sur graphiques/tableaux financiers</li>
+                    <li><strong>Projet :</strong> Extracteur automatique de données de bilans</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="week-block">
+            <h2>🔍 SEMAINES 7-8 : Audit Intelligent + MLOps Finance + Projets Finaux</h2>
+            
+            <div class="time-slot morning">
+                <h3>🌅 MATIN (3h) : IA pour Audit et Conformité</h3>
+                <p><strong>Objectif :</strong> Audit intelligent et détection de fraudes</p>
+                <a href="https://www.coursera.org/learn/fraud-detection" class="course-link" target="_blank">Fraud Detection in Financial Transactions (University of California, Irvine)</a>
+                <a href="https://www.coursera.org/learn/risk-management-data" class="course-link" target="_blank">Risk Management with Data (University of California, Davis)</a>
+                <ul>
+                    <li>Détection de fraudes avec ML (isolation forest, one-class SVM)</li>
+                    <li>Analyse de réseau pour transactions suspectes</li>
+                    <li>Tests d'audit automatisés avec seuils adaptatifs</li>
+                    <li>Scoring de risque client avec ML</li>
+                    <li>Conformité réglementaire automatisée (IFRS, SOX)</li>
+                </ul>
+            </div>
+
+            <div class="time-slot afternoon">
+                <h3>☀️ APRÈS-MIDI (3h) : MLOps et Déploiement Finance</h3>
+                <p><strong>Objectif :</strong> Industrialiser et déployer des solutions IA en finance</p>
+                <a href="https://www.coursera.org/learn/machine-learning-modeling-pipelines-in-production" class="course-link" target="_blank">Machine Learning Modeling Pipelines in Production (DeepLearning.AI)</a>
+                <a href="https://www.coursera.org/learn/mlops-fundamentals" class="course-link" target="_blank">MLOps | Machine Learning Operations (Duke University)</a>
+                <ul>
+                    <li>CI/CD pour modèles ML financiers</li>
+                    <li>Monitoring en temps réel (drift detection)</li>
+                    <li>A/B testing pour stratégies de trading</li>
+                    <li>Kubernetes pour scaling de modèles</li>
+                    <li>Gouvernance et traçabilité des modèles</li>
+                </ul>
+            </div>
+
+            <div class="time-slot evening">
+                <h3>🌙 SOIR (2h) : Projets Finaux Intégrés</h3>
+                <p><strong>Objectif :</strong> Portfolio de projets experts niveau industrie</p>
+                <ul>
+                    <li><strong>Projet 1 :</strong> Plateforme de trading automatisé (RL + ML)</li>
+                    <li><strong>Projet 2 :</strong> Système d'audit intelligent (NLP + Computer Vision)</li>
+                    <li><strong>Projet 3 :</strong> Dashboard comptabilité automatisée temps réel</li>
+                    <li><strong>Présentation finale :</strong> Demo live devant jury d'experts</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="project-highlight">
+            <h2>🚀 Projets Capstone (4 semaines finales)</h2>
+            <p><strong>Réalisation de 3 projets industriels en parallèle :</strong></p>
+            <ol>
+                <li><strong>Quant Trading Bot :</strong> Stratégie multi-actifs avec RL + sentiment analysis + gestion des risques temps réel</li>
+                <li><strong>Smart Audit Platform :</strong> Détection automatique d'anomalies comptables + génération de rapports d'audit + scoring de risque</li>
+                <li><strong>Automated Accounting Suite :</strong> OCR documents + classification écritures + rapprochements + tableau de bord exécutif</li>
+            </ol>
+        </div>
+
+        <div class="expert-level">
+            <h2>🎯 Compétences Expert Acquises</h2>
+            <p><strong>Après 4 mois (Bootcamp 1 + 2), capacité de :</strong></p>
+            <ul>
+                <li>🤖 <strong>Créer des algorithmes de trading</strong> rentables et robustes</li>
+                <li>📊 <strong>Automatiser 80% des processus comptables</strong> d'une entreprise</li>
+                <li>🔍 <strong>Déployer des systèmes d'audit intelligent</strong> détectant fraudes et anomalies</li>
+                <li>📈 <strong>Développer des modèles prédictifs</strong> pour risques financiers</li>
+                <li>🏗️ <strong>Industrialiser des solutions IA</strong> avec MLOps finance</li>
+                <li>💼 <strong>Conseiller les directions</strong> sur la transformation numérique finance</li>
+            </ul>
+        </div>
+
+        <div class="tip">
+            <h2>💡 Technologies Maîtrisées</h2>
+            <p><strong>Stack technique expert :</strong></p>
+            <ul>
+                <li><strong>ML/DL :</strong> Scikit-learn, TensorFlow, PyTorch, XGBoost, LightGBM</li>
+                <li><strong>Finance :</strong> QuantLib, Zipline, Backtrader, TA-Lib, Alpha Vantage</li>
+                <li><strong>NLP :</strong> spaCy, NLTK, Transformers (Hugging Face), OpenAI API</li>
+                <li><strong>Computer Vision :</strong> OpenCV, Tesseract, YOLO, PIL</li>
+                <li><strong>MLOps :</strong> MLflow, Kubeflow, Docker, Kubernetes, Apache Airflow</li>
+                <li><strong>Visualisation :</strong> Plotly, Dash, Streamlit, Tableau</li>
+            </ul>
+        </div>
+
+        <div class="warning">
+            <h2>⚠️ Niveau d'Exigence Expert</h2>
+            <ul>
+                <li><strong>Prérequis absolus :</strong> Bootcamp 1 complété avec succès</li>
+                <li><strong>Rythme intense :</strong> 8h/jour de concentration maximale</li>
+                <li><strong>Projets industriels :</strong> Qualité professionnelle exigée</li>
+                <li><strong>Veille technologique :</strong> Suivi des dernières innovations IA finance</li>
+                <li><strong>Présentation finale :</strong> Demo devant jury d'experts industrie</li>
+            </ul>
+        </div>
+
+        <div style="background: linear-gradient(135deg, #1a365d 0%, #2a5298 100%); color: white; padding: 25px; border-radius: 12px; margin-top: 40px; text-align: center;">
+            <h2 style="color: white; border: none; margin-bottom: 15px;">🏆 Résultat Final : Expert IA Finance Quantitative</h2>
+            <p style="font-size: 1.2em; margin-bottom: 0;">
+                <strong>Capable de révolutionner n'importe quelle institution financière avec l'IA</strong><br>
+                Niveau senior consultant | Salaire 80-120k€ | Poste de responsabilité immédiat
+            </p>
+        </div>
+    </div>
+</body>
+</html>
